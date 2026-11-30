@@ -1,0 +1,1217 @@
+[
+ {
+  "variant": "TF-IDF only",
+  "model_seed": 0,
+  "rate": 0.0,
+  "noise_seed": 0,
+  "f1": 0.9991058122205663,
+  "precision": 1.0,
+  "recall": 0.9982132221560452
+ },
+ {
+  "variant": "TF-IDF only",
+  "model_seed": 0,
+  "rate": 0.0,
+  "noise_seed": 1,
+  "f1": 0.9991058122205663,
+  "precision": 1.0,
+  "recall": 0.9982132221560452
+ },
+ {
+  "variant": "TF-IDF only",
+  "model_seed": 0,
+  "rate": 0.0,
+  "noise_seed": 2,
+  "f1": 0.9991058122205663,
+  "precision": 1.0,
+  "recall": 0.9982132221560452
+ },
+ {
+  "variant": "TF-IDF only",
+  "model_seed": 0,
+  "rate": 0.05,
+  "noise_seed": 0,
+  "f1": 0.9272030651340997,
+  "precision": 0.9993117687543015,
+  "recall": 0.8648004764740918
+ },
+ {
+  "variant": "TF-IDF only",
+  "model_seed": 0,
+  "rate": 0.05,
+  "noise_seed": 1,
+  "f1": 0.929595412551768,
+  "precision": 0.9993150684931507,
+  "recall": 0.8689696247766527
+ },
+ {
+  "variant": "TF-IDF only",
+  "model_seed": 0,
+  "rate": 0.05,
+  "noise_seed": 2,
+  "f1": 0.9292543021032504,
+  "precision": 0.9993145990404386,
+  "recall": 0.8683740321620012
+ },
+ {
+  "variant": "TF-IDF only",
+  "model_seed": 0,
+  "rate": 0.1,
+  "noise_seed": 0,
+  "f1": 0.9216501439078989,
+  "precision": 0.9951657458563536,
+  "recall": 0.8582489577129243
+ },
+ {
+  "variant": "TF-IDF only",
+  "model_seed": 0,
+  "rate": 0.1,
+  "noise_seed": 1,
+  "f1": 0.9140650144834245,
+  "precision": 0.9943977591036415,
+  "recall": 0.8457415128052412
+ },
+ {
+  "variant": "TF-IDF only",
+  "model_seed": 0,
+  "rate": 0.1,
+  "noise_seed": 2,
+  "f1": 0.9186756669881068,
+  "precision": 0.9979050279329609,
+  "recall": 0.8511018463371054
+ },
+ {
+  "variant": "TF-IDF only",
+  "model_seed": 0,
+  "rate": 0.15,
+  "noise_seed": 0,
+  "f1": 0.9252891528602688,
+  "precision": 0.9736842105263158,
+  "recall": 0.8814770696843359
+ },
+ {
+  "variant": "TF-IDF only",
+  "model_seed": 0,
+  "rate": 0.15,
+  "noise_seed": 1,
+  "f1": 0.9163023110555902,
+  "precision": 0.9632304661851608,
+  "recall": 0.8737343656938654
+ },
+ {
+  "variant": "TF-IDF only",
+  "model_seed": 0,
+  "rate": 0.15,
+  "noise_seed": 2,
+  "f1": 0.9245696400625978,
+  "precision": 0.9742744063324539,
+  "recall": 0.8796902918403812
+ },
+ {
+  "variant": "TF-IDF only",
+  "model_seed": 0,
+  "rate": 0.2,
+  "noise_seed": 0,
+  "f1": 0.9075022597167821,
+  "precision": 0.9182926829268293,
+  "recall": 0.8969624776652769
+ },
+ {
+  "variant": "TF-IDF only",
+  "model_seed": 0,
+  "rate": 0.2,
+  "noise_seed": 1,
+  "f1": 0.9059212503757138,
+  "precision": 0.9144417475728155,
+  "recall": 0.8975580702799285
+ },
+ {
+  "variant": "TF-IDF only",
+  "model_seed": 0,
+  "rate": 0.2,
+  "noise_seed": 2,
+  "f1": 0.9075528700906345,
+  "precision": 0.9209074187614961,
+  "recall": 0.8945801072066706
+ },
+ {
+  "variant": "TF-IDF only",
+  "model_seed": 1,
+  "rate": 0.0,
+  "noise_seed": 0,
+  "f1": 0.9991058122205663,
+  "precision": 1.0,
+  "recall": 0.9982132221560452
+ },
+ {
+  "variant": "TF-IDF only",
+  "model_seed": 1,
+  "rate": 0.0,
+  "noise_seed": 1,
+  "f1": 0.9991058122205663,
+  "precision": 1.0,
+  "recall": 0.9982132221560452
+ },
+ {
+  "variant": "TF-IDF only",
+  "model_seed": 1,
+  "rate": 0.0,
+  "noise_seed": 2,
+  "f1": 0.9991058122205663,
+  "precision": 1.0,
+  "recall": 0.9982132221560452
+ },
+ {
+  "variant": "TF-IDF only",
+  "model_seed": 1,
+  "rate": 0.05,
+  "noise_seed": 0,
+  "f1": 0.9261744966442953,
+  "precision": 0.9993103448275862,
+  "recall": 0.863013698630137
+ },
+ {
+  "variant": "TF-IDF only",
+  "model_seed": 1,
+  "rate": 0.05,
+  "noise_seed": 1,
+  "f1": 0.9285714285714286,
+  "precision": 0.9993136582017845,
+  "recall": 0.867182846932698
+ },
+ {
+  "variant": "TF-IDF only",
+  "model_seed": 1,
+  "rate": 0.05,
+  "noise_seed": 2,
+  "f1": 0.9282296650717703,
+  "precision": 0.9993131868131868,
+  "recall": 0.8665872543180465
+ },
+ {
+  "variant": "TF-IDF only",
+  "model_seed": 1,
+  "rate": 0.1,
+  "noise_seed": 0,
+  "f1": 0.9190751445086706,
+  "precision": 0.997212543554007,
+  "recall": 0.8522930315664086
+ },
+ {
+  "variant": "TF-IDF only",
+  "model_seed": 1,
+  "rate": 0.1,
+  "noise_seed": 1,
+  "f1": 0.911376087657106,
+  "precision": 0.9929775280898876,
+  "recall": 0.8421679571173317
+ },
+ {
+  "variant": "TF-IDF only",
+  "model_seed": 1,
+  "rate": 0.1,
+  "noise_seed": 2,
+  "f1": 0.9155927835051546,
+  "precision": 0.9971929824561403,
+  "recall": 0.8463371054198928
+ },
+ {
+  "variant": "TF-IDF only",
+  "model_seed": 1,
+  "rate": 0.15,
+  "noise_seed": 0,
+  "f1": 0.9154885328306629,
+  "precision": 0.96875,
+  "recall": 0.8677784395473496
+ },
+ {
+  "variant": "TF-IDF only",
+  "model_seed": 1,
+  "rate": 0.15,
+  "noise_seed": 1,
+  "f1": 0.9104055328513047,
+  "precision": 0.9640479360852197,
+  "recall": 0.8624181060154854
+ },
+ {
+  "variant": "TF-IDF only",
+  "model_seed": 1,
+  "rate": 0.15,
+  "noise_seed": 2,
+  "f1": 0.9160063391442155,
+  "precision": 0.9789972899728997,
+  "recall": 0.8606313281715307
+ },
+ {
+  "variant": "TF-IDF only",
+  "model_seed": 1,
+  "rate": 0.2,
+  "noise_seed": 0,
+  "f1": 0.9085923217550275,
+  "precision": 0.9301310043668122,
+  "recall": 0.8880285884455033
+ },
+ {
+  "variant": "TF-IDF only",
+  "model_seed": 1,
+  "rate": 0.2,
+  "noise_seed": 1,
+  "f1": 0.9083129584352079,
+  "precision": 0.9328311362209667,
+  "recall": 0.8850506253722454
+ },
+ {
+  "variant": "TF-IDF only",
+  "model_seed": 1,
+  "rate": 0.2,
+  "noise_seed": 2,
+  "f1": 0.9106539760515812,
+  "precision": 0.9397972116603295,
+  "recall": 0.8832638475282907
+ },
+ {
+  "variant": "TF-IDF only",
+  "model_seed": 2,
+  "rate": 0.0,
+  "noise_seed": 0,
+  "f1": 0.9991058122205663,
+  "precision": 1.0,
+  "recall": 0.9982132221560452
+ },
+ {
+  "variant": "TF-IDF only",
+  "model_seed": 2,
+  "rate": 0.0,
+  "noise_seed": 1,
+  "f1": 0.9991058122205663,
+  "precision": 1.0,
+  "recall": 0.9982132221560452
+ },
+ {
+  "variant": "TF-IDF only",
+  "model_seed": 2,
+  "rate": 0.0,
+  "noise_seed": 2,
+  "f1": 0.9991058122205663,
+  "precision": 1.0,
+  "recall": 0.9982132221560452
+ },
+ {
+  "variant": "TF-IDF only",
+  "model_seed": 2,
+  "rate": 0.05,
+  "noise_seed": 0,
+  "f1": 0.9272030651340997,
+  "precision": 0.9993117687543015,
+  "recall": 0.8648004764740918
+ },
+ {
+  "variant": "TF-IDF only",
+  "model_seed": 2,
+  "rate": 0.05,
+  "noise_seed": 1,
+  "f1": 0.929595412551768,
+  "precision": 0.9993150684931507,
+  "recall": 0.8689696247766527
+ },
+ {
+  "variant": "TF-IDF only",
+  "model_seed": 2,
+  "rate": 0.05,
+  "noise_seed": 2,
+  "f1": 0.9292543021032504,
+  "precision": 0.9993145990404386,
+  "recall": 0.8683740321620012
+ },
+ {
+  "variant": "TF-IDF only",
+  "model_seed": 2,
+  "rate": 0.1,
+  "noise_seed": 0,
+  "f1": 0.9219903691813804,
+  "precision": 1.0,
+  "recall": 0.8552709946396665
+ },
+ {
+  "variant": "TF-IDF only",
+  "model_seed": 2,
+  "rate": 0.1,
+  "noise_seed": 1,
+  "f1": 0.9147286821705426,
+  "precision": 0.9992942836979535,
+  "recall": 0.8433591423466349
+ },
+ {
+  "variant": "TF-IDF only",
+  "model_seed": 2,
+  "rate": 0.1,
+  "noise_seed": 2,
+  "f1": 0.9185185185185185,
+  "precision": 1.0,
+  "recall": 0.8493150684931506
+ },
+ {
+  "variant": "TF-IDF only",
+  "model_seed": 2,
+  "rate": 0.15,
+  "noise_seed": 0,
+  "f1": 0.9201136722450268,
+  "precision": 0.9791666666666666,
+  "recall": 0.8677784395473496
+ },
+ {
+  "variant": "TF-IDF only",
+  "model_seed": 2,
+  "rate": 0.15,
+  "noise_seed": 1,
+  "f1": 0.9175062972292192,
+  "precision": 0.9732798931195725,
+  "recall": 0.8677784395473496
+ },
+ {
+  "variant": "TF-IDF only",
+  "model_seed": 2,
+  "rate": 0.15,
+  "noise_seed": 2,
+  "f1": 0.9130572241542839,
+  "precision": 0.9730458221024259,
+  "recall": 0.8600357355568791
+ },
+ {
+  "variant": "TF-IDF only",
+  "model_seed": 2,
+  "rate": 0.2,
+  "noise_seed": 0,
+  "f1": 0.902714242146996,
+  "precision": 0.925,
+  "recall": 0.8814770696843359
+ },
+ {
+  "variant": "TF-IDF only",
+  "model_seed": 2,
+  "rate": 0.2,
+  "noise_seed": 1,
+  "f1": 0.9032846715328468,
+  "precision": 0.9229334990677439,
+  "recall": 0.8844550327575939
+ },
+ {
+  "variant": "TF-IDF only",
+  "model_seed": 2,
+  "rate": 0.2,
+  "noise_seed": 2,
+  "f1": 0.9067563436258025,
+  "precision": 0.9315326633165829,
+  "recall": 0.8832638475282907
+ },
+ {
+  "variant": "TF-IDF + entropy",
+  "model_seed": 0,
+  "rate": 0.0,
+  "noise_seed": 0,
+  "f1": 0.9991058122205663,
+  "precision": 1.0,
+  "recall": 0.9982132221560452
+ },
+ {
+  "variant": "TF-IDF + entropy",
+  "model_seed": 0,
+  "rate": 0.0,
+  "noise_seed": 1,
+  "f1": 0.9991058122205663,
+  "precision": 1.0,
+  "recall": 0.9982132221560452
+ },
+ {
+  "variant": "TF-IDF + entropy",
+  "model_seed": 0,
+  "rate": 0.0,
+  "noise_seed": 2,
+  "f1": 0.9991058122205663,
+  "precision": 1.0,
+  "recall": 0.9982132221560452
+ },
+ {
+  "variant": "TF-IDF + entropy",
+  "model_seed": 0,
+  "rate": 0.05,
+  "noise_seed": 0,
+  "f1": 0.9261744966442953,
+  "precision": 0.9993103448275862,
+  "recall": 0.863013698630137
+ },
+ {
+  "variant": "TF-IDF + entropy",
+  "model_seed": 0,
+  "rate": 0.05,
+  "noise_seed": 1,
+  "f1": 0.9275454835620811,
+  "precision": 0.9993122420907841,
+  "recall": 0.8653960690887433
+ },
+ {
+  "variant": "TF-IDF + entropy",
+  "model_seed": 0,
+  "rate": 0.05,
+  "noise_seed": 2,
+  "f1": 0.9272030651340997,
+  "precision": 0.9993117687543015,
+  "recall": 0.8648004764740918
+ },
+ {
+  "variant": "TF-IDF + entropy",
+  "model_seed": 0,
+  "rate": 0.1,
+  "noise_seed": 0,
+  "f1": 0.917684887459807,
+  "precision": 0.9972047519217331,
+  "recall": 0.8499106611078022
+ },
+ {
+  "variant": "TF-IDF + entropy",
+  "model_seed": 0,
+  "rate": 0.1,
+  "noise_seed": 1,
+  "f1": 0.9104429356611704,
+  "precision": 0.9957567185289957,
+  "recall": 0.8385944014294223
+ },
+ {
+  "variant": "TF-IDF + entropy",
+  "model_seed": 0,
+  "rate": 0.1,
+  "noise_seed": 2,
+  "f1": 0.915483870967742,
+  "precision": 0.9985925404644617,
+  "recall": 0.8451459201905897
+ },
+ {
+  "variant": "TF-IDF + entropy",
+  "model_seed": 0,
+  "rate": 0.15,
+  "noise_seed": 0,
+  "f1": 0.9150615724660562,
+  "precision": 0.9737903225806451,
+  "recall": 0.863013698630137
+ },
+ {
+  "variant": "TF-IDF + entropy",
+  "model_seed": 0,
+  "rate": 0.15,
+  "noise_seed": 1,
+  "f1": 0.9089763779527559,
+  "precision": 0.964572192513369,
+  "recall": 0.8594401429422275
+ },
+ {
+  "variant": "TF-IDF + entropy",
+  "model_seed": 0,
+  "rate": 0.15,
+  "noise_seed": 2,
+  "f1": 0.9129471351693574,
+  "precision": 0.9743243243243244,
+  "recall": 0.8588445503275759
+ },
+ {
+  "variant": "TF-IDF + entropy",
+  "model_seed": 0,
+  "rate": 0.2,
+  "noise_seed": 0,
+  "f1": 0.9031469599755576,
+  "precision": 0.9272271016311167,
+  "recall": 0.8802858844550328
+ },
+ {
+  "variant": "TF-IDF + entropy",
+  "model_seed": 0,
+  "rate": 0.2,
+  "noise_seed": 1,
+  "f1": 0.8976617066504707,
+  "precision": 0.9157372986369269,
+  "recall": 0.8802858844550328
+ },
+ {
+  "variant": "TF-IDF + entropy",
+  "model_seed": 0,
+  "rate": 0.2,
+  "noise_seed": 2,
+  "f1": 0.9011592434411226,
+  "precision": 0.9237023139462164,
+  "recall": 0.8796902918403812
+ },
+ {
+  "variant": "TF-IDF + entropy",
+  "model_seed": 1,
+  "rate": 0.0,
+  "noise_seed": 0,
+  "f1": 0.9991058122205663,
+  "precision": 1.0,
+  "recall": 0.9982132221560452
+ },
+ {
+  "variant": "TF-IDF + entropy",
+  "model_seed": 1,
+  "rate": 0.0,
+  "noise_seed": 1,
+  "f1": 0.9991058122205663,
+  "precision": 1.0,
+  "recall": 0.9982132221560452
+ },
+ {
+  "variant": "TF-IDF + entropy",
+  "model_seed": 1,
+  "rate": 0.0,
+  "noise_seed": 2,
+  "f1": 0.9991058122205663,
+  "precision": 1.0,
+  "recall": 0.9982132221560452
+ },
+ {
+  "variant": "TF-IDF + entropy",
+  "model_seed": 1,
+  "rate": 0.05,
+  "noise_seed": 0,
+  "f1": 0.9274992015330565,
+  "precision": 1.0,
+  "recall": 0.8648004764740918
+ },
+ {
+  "variant": "TF-IDF + entropy",
+  "model_seed": 1,
+  "rate": 0.05,
+  "noise_seed": 1,
+  "f1": 0.929595412551768,
+  "precision": 0.9993150684931507,
+  "recall": 0.8689696247766527
+ },
+ {
+  "variant": "TF-IDF + entropy",
+  "model_seed": 1,
+  "rate": 0.05,
+  "noise_seed": 2,
+  "f1": 0.9292543021032504,
+  "precision": 0.9993145990404386,
+  "recall": 0.8683740321620012
+ },
+ {
+  "variant": "TF-IDF + entropy",
+  "model_seed": 1,
+  "rate": 0.1,
+  "noise_seed": 0,
+  "f1": 0.9237179487179488,
+  "precision": 1.0,
+  "recall": 0.8582489577129243
+ },
+ {
+  "variant": "TF-IDF + entropy",
+  "model_seed": 1,
+  "rate": 0.1,
+  "noise_seed": 1,
+  "f1": 0.9154293092317625,
+  "precision": 0.9992952783650458,
+  "recall": 0.8445503275759381
+ },
+ {
+  "variant": "TF-IDF + entropy",
+  "model_seed": 1,
+  "rate": 0.1,
+  "noise_seed": 2,
+  "f1": 0.9185185185185185,
+  "precision": 1.0,
+  "recall": 0.8493150684931506
+ },
+ {
+  "variant": "TF-IDF + entropy",
+  "model_seed": 1,
+  "rate": 0.15,
+  "noise_seed": 0,
+  "f1": 0.9178255372945638,
+  "precision": 0.9777777777777777,
+  "recall": 0.8648004764740918
+ },
+ {
+  "variant": "TF-IDF + entropy",
+  "model_seed": 1,
+  "rate": 0.15,
+  "noise_seed": 1,
+  "f1": 0.9138529504575575,
+  "precision": 0.9718120805369127,
+  "recall": 0.8624181060154854
+ },
+ {
+  "variant": "TF-IDF + entropy",
+  "model_seed": 1,
+  "rate": 0.15,
+  "noise_seed": 2,
+  "f1": 0.9154260373772569,
+  "precision": 0.9776725304465493,
+  "recall": 0.8606313281715307
+ },
+ {
+  "variant": "TF-IDF + entropy",
+  "model_seed": 1,
+  "rate": 0.2,
+  "noise_seed": 0,
+  "f1": 0.903028449066993,
+  "precision": 0.9283018867924528,
+  "recall": 0.8790946992257296
+ },
+ {
+  "variant": "TF-IDF + entropy",
+  "model_seed": 1,
+  "rate": 0.2,
+  "noise_seed": 1,
+  "f1": 0.8996645318694724,
+  "precision": 0.921875,
+  "recall": 0.878499106611078
+ },
+ {
+  "variant": "TF-IDF + entropy",
+  "model_seed": 1,
+  "rate": 0.2,
+  "noise_seed": 2,
+  "f1": 0.9016242721422004,
+  "precision": 0.9286616161616161,
+  "recall": 0.8761167361524718
+ },
+ {
+  "variant": "TF-IDF + entropy",
+  "model_seed": 2,
+  "rate": 0.0,
+  "noise_seed": 0,
+  "f1": 0.9991058122205663,
+  "precision": 1.0,
+  "recall": 0.9982132221560452
+ },
+ {
+  "variant": "TF-IDF + entropy",
+  "model_seed": 2,
+  "rate": 0.0,
+  "noise_seed": 1,
+  "f1": 0.9991058122205663,
+  "precision": 1.0,
+  "recall": 0.9982132221560452
+ },
+ {
+  "variant": "TF-IDF + entropy",
+  "model_seed": 2,
+  "rate": 0.0,
+  "noise_seed": 2,
+  "f1": 0.9991058122205663,
+  "precision": 1.0,
+  "recall": 0.9982132221560452
+ },
+ {
+  "variant": "TF-IDF + entropy",
+  "model_seed": 2,
+  "rate": 0.05,
+  "noise_seed": 0,
+  "f1": 0.9268604279782817,
+  "precision": 0.9993112947658402,
+  "recall": 0.8642048838594402
+ },
+ {
+  "variant": "TF-IDF + entropy",
+  "model_seed": 2,
+  "rate": 0.05,
+  "noise_seed": 1,
+  "f1": 0.9292543021032504,
+  "precision": 0.9993145990404386,
+  "recall": 0.8683740321620012
+ },
+ {
+  "variant": "TF-IDF + entropy",
+  "model_seed": 2,
+  "rate": 0.05,
+  "noise_seed": 2,
+  "f1": 0.9289129741791521,
+  "precision": 0.9993141289437586,
+  "recall": 0.8677784395473496
+ },
+ {
+  "variant": "TF-IDF + entropy",
+  "model_seed": 2,
+  "rate": 0.1,
+  "noise_seed": 0,
+  "f1": 0.9183477425552353,
+  "precision": 0.9930747922437673,
+  "recall": 0.8540798094103633
+ },
+ {
+  "variant": "TF-IDF + entropy",
+  "model_seed": 2,
+  "rate": 0.1,
+  "noise_seed": 1,
+  "f1": 0.9114901834567106,
+  "precision": 0.9915966386554622,
+  "recall": 0.8433591423466349
+ },
+ {
+  "variant": "TF-IDF + entropy",
+  "model_seed": 2,
+  "rate": 0.1,
+  "noise_seed": 2,
+  "f1": 0.916988416988417,
+  "precision": 0.9972008397480756,
+  "recall": 0.848719475878499
+ },
+ {
+  "variant": "TF-IDF + entropy",
+  "model_seed": 2,
+  "rate": 0.15,
+  "noise_seed": 0,
+  "f1": 0.9151151782896813,
+  "precision": 0.9731543624161074,
+  "recall": 0.8636092912447886
+ },
+ {
+  "variant": "TF-IDF + entropy",
+  "model_seed": 2,
+  "rate": 0.15,
+  "noise_seed": 1,
+  "f1": 0.906859660163625,
+  "precision": 0.9613075383589059,
+  "recall": 0.8582489577129243
+ },
+ {
+  "variant": "TF-IDF + entropy",
+  "model_seed": 2,
+  "rate": 0.15,
+  "noise_seed": 2,
+  "f1": 0.9137985475213135,
+  "precision": 0.9724462365591398,
+  "recall": 0.8618225134008338
+ },
+ {
+  "variant": "TF-IDF + entropy",
+  "model_seed": 2,
+  "rate": 0.2,
+  "noise_seed": 0,
+  "f1": 0.893848009650181,
+  "precision": 0.9053145998778253,
+  "recall": 0.8826682549136391
+ },
+ {
+  "variant": "TF-IDF + entropy",
+  "model_seed": 2,
+  "rate": 0.2,
+  "noise_seed": 1,
+  "f1": 0.8892900120336944,
+  "precision": 0.8984802431610942,
+  "recall": 0.8802858844550328
+ },
+ {
+  "variant": "TF-IDF + entropy",
+  "model_seed": 2,
+  "rate": 0.2,
+  "noise_seed": 2,
+  "f1": 0.8900999091734787,
+  "precision": 0.9051724137931034,
+  "recall": 0.8755211435378202
+ },
+ {
+  "variant": "TF-IDF + entropy + shape",
+  "model_seed": 0,
+  "rate": 0.0,
+  "noise_seed": 0,
+  "f1": 0.9991058122205663,
+  "precision": 1.0,
+  "recall": 0.9982132221560452
+ },
+ {
+  "variant": "TF-IDF + entropy + shape",
+  "model_seed": 0,
+  "rate": 0.0,
+  "noise_seed": 1,
+  "f1": 0.9991058122205663,
+  "precision": 1.0,
+  "recall": 0.9982132221560452
+ },
+ {
+  "variant": "TF-IDF + entropy + shape",
+  "model_seed": 0,
+  "rate": 0.0,
+  "noise_seed": 2,
+  "f1": 0.9991058122205663,
+  "precision": 1.0,
+  "recall": 0.9982132221560452
+ },
+ {
+  "variant": "TF-IDF + entropy + shape",
+  "model_seed": 0,
+  "rate": 0.05,
+  "noise_seed": 0,
+  "f1": 0.9309137217446674,
+  "precision": 1.0,
+  "recall": 0.8707564026206075
+ },
+ {
+  "variant": "TF-IDF + entropy + shape",
+  "model_seed": 0,
+  "rate": 0.05,
+  "noise_seed": 1,
+  "f1": 0.9322734499205088,
+  "precision": 1.0,
+  "recall": 0.8731387730792138
+ },
+ {
+  "variant": "TF-IDF + entropy + shape",
+  "model_seed": 0,
+  "rate": 0.05,
+  "noise_seed": 2,
+  "f1": 0.9315940184537066,
+  "precision": 1.0,
+  "recall": 0.8719475878499107
+ },
+ {
+  "variant": "TF-IDF + entropy + shape",
+  "model_seed": 0,
+  "rate": 0.1,
+  "noise_seed": 0,
+  "f1": 0.9235181644359465,
+  "precision": 0.9931459904043866,
+  "recall": 0.863013698630137
+ },
+ {
+  "variant": "TF-IDF + entropy + shape",
+  "model_seed": 0,
+  "rate": 0.1,
+  "noise_seed": 1,
+  "f1": 0.9199231262011531,
+  "precision": 0.9951489951489951,
+  "recall": 0.8552709946396665
+ },
+ {
+  "variant": "TF-IDF + entropy + shape",
+  "model_seed": 0,
+  "rate": 0.1,
+  "noise_seed": 2,
+  "f1": 0.923961661341853,
+  "precision": 0.9965541006202618,
+  "recall": 0.8612269207861822
+ },
+ {
+  "variant": "TF-IDF + entropy + shape",
+  "model_seed": 0,
+  "rate": 0.15,
+  "noise_seed": 0,
+  "f1": 0.922544080604534,
+  "precision": 0.978623914495658,
+  "recall": 0.8725431804645623
+ },
+ {
+  "variant": "TF-IDF + entropy + shape",
+  "model_seed": 0,
+  "rate": 0.15,
+  "noise_seed": 1,
+  "f1": 0.9243856332703214,
+  "precision": 0.9812709030100334,
+  "recall": 0.8737343656938654
+ },
+ {
+  "variant": "TF-IDF + entropy + shape",
+  "model_seed": 0,
+  "rate": 0.15,
+  "noise_seed": 2,
+  "f1": 0.9209860935524652,
+  "precision": 0.9811447811447811,
+  "recall": 0.8677784395473496
+ },
+ {
+  "variant": "TF-IDF + entropy + shape",
+  "model_seed": 0,
+  "rate": 0.2,
+  "noise_seed": 0,
+  "f1": 0.9074809160305344,
+  "precision": 0.931077694235589,
+  "recall": 0.8850506253722454
+ },
+ {
+  "variant": "TF-IDF + entropy + shape",
+  "model_seed": 0,
+  "rate": 0.2,
+  "noise_seed": 1,
+  "f1": 0.9039341262580055,
+  "precision": 0.92625,
+  "recall": 0.8826682549136391
+ },
+ {
+  "variant": "TF-IDF + entropy + shape",
+  "model_seed": 0,
+  "rate": 0.2,
+  "noise_seed": 2,
+  "f1": 0.9097072419106318,
+  "precision": 0.9425287356321839,
+  "recall": 0.8790946992257296
+ },
+ {
+  "variant": "TF-IDF + entropy + shape",
+  "model_seed": 1,
+  "rate": 0.0,
+  "noise_seed": 0,
+  "f1": 0.9991058122205663,
+  "precision": 1.0,
+  "recall": 0.9982132221560452
+ },
+ {
+  "variant": "TF-IDF + entropy + shape",
+  "model_seed": 1,
+  "rate": 0.0,
+  "noise_seed": 1,
+  "f1": 0.9991058122205663,
+  "precision": 1.0,
+  "recall": 0.9982132221560452
+ },
+ {
+  "variant": "TF-IDF + entropy + shape",
+  "model_seed": 1,
+  "rate": 0.0,
+  "noise_seed": 2,
+  "f1": 0.9991058122205663,
+  "precision": 1.0,
+  "recall": 0.9982132221560452
+ },
+ {
+  "variant": "TF-IDF + entropy + shape",
+  "model_seed": 1,
+  "rate": 0.05,
+  "noise_seed": 0,
+  "f1": 0.9329946014607812,
+  "precision": 0.9993197278911564,
+  "recall": 0.8749255509231686
+ },
+ {
+  "variant": "TF-IDF + entropy + shape",
+  "model_seed": 1,
+  "rate": 0.05,
+  "noise_seed": 1,
+  "f1": 0.9346861128725428,
+  "precision": 0.9993220338983051,
+  "recall": 0.8779035139964264
+ },
+ {
+  "variant": "TF-IDF + entropy + shape",
+  "model_seed": 1,
+  "rate": 0.05,
+  "noise_seed": 2,
+  "f1": 0.9333333333333333,
+  "precision": 0.9993201903467029,
+  "recall": 0.8755211435378202
+ },
+ {
+  "variant": "TF-IDF + entropy + shape",
+  "model_seed": 1,
+  "rate": 0.1,
+  "noise_seed": 0,
+  "f1": 0.928412344893414,
+  "precision": 0.9965846994535519,
+  "recall": 0.8689696247766527
+ },
+ {
+  "variant": "TF-IDF + entropy + shape",
+  "model_seed": 1,
+  "rate": 0.1,
+  "noise_seed": 1,
+  "f1": 0.921800191509735,
+  "precision": 0.9931224209078404,
+  "recall": 0.8600357355568791
+ },
+ {
+  "variant": "TF-IDF + entropy + shape",
+  "model_seed": 1,
+  "rate": 0.1,
+  "noise_seed": 2,
+  "f1": 0.9232245681381958,
+  "precision": 0.9972356599861782,
+  "recall": 0.8594401429422275
+ },
+ {
+  "variant": "TF-IDF + entropy + shape",
+  "model_seed": 1,
+  "rate": 0.15,
+  "noise_seed": 0,
+  "f1": 0.924375,
+  "precision": 0.9723865877712031,
+  "recall": 0.8808814770696843
+ },
+ {
+  "variant": "TF-IDF + entropy + shape",
+  "model_seed": 1,
+  "rate": 0.15,
+  "noise_seed": 1,
+  "f1": 0.9273917108133375,
+  "precision": 0.9725490196078431,
+  "recall": 0.8862418106015485
+ },
+ {
+  "variant": "TF-IDF + entropy + shape",
+  "model_seed": 1,
+  "rate": 0.15,
+  "noise_seed": 2,
+  "f1": 0.923943661971831,
+  "precision": 0.9736147757255936,
+  "recall": 0.8790946992257296
+ },
+ {
+  "variant": "TF-IDF + entropy + shape",
+  "model_seed": 1,
+  "rate": 0.2,
+  "noise_seed": 0,
+  "f1": 0.9097516656571775,
+  "precision": 0.9254467036352434,
+  "recall": 0.8945801072066706
+ },
+ {
+  "variant": "TF-IDF + entropy + shape",
+  "model_seed": 1,
+  "rate": 0.2,
+  "noise_seed": 1,
+  "f1": 0.9051932367149759,
+  "precision": 0.9179424372320881,
+  "recall": 0.8927933293627159
+ },
+ {
+  "variant": "TF-IDF + entropy + shape",
+  "model_seed": 1,
+  "rate": 0.2,
+  "noise_seed": 2,
+  "f1": 0.9121415497254424,
+  "precision": 0.9349593495934959,
+  "recall": 0.8904109589041096
+ },
+ {
+  "variant": "TF-IDF + entropy + shape",
+  "model_seed": 2,
+  "rate": 0.0,
+  "noise_seed": 0,
+  "f1": 0.9991058122205663,
+  "precision": 1.0,
+  "recall": 0.9982132221560452
+ },
+ {
+  "variant": "TF-IDF + entropy + shape",
+  "model_seed": 2,
+  "rate": 0.0,
+  "noise_seed": 1,
+  "f1": 0.9991058122205663,
+  "precision": 1.0,
+  "recall": 0.9982132221560452
+ },
+ {
+  "variant": "TF-IDF + entropy + shape",
+  "model_seed": 2,
+  "rate": 0.0,
+  "noise_seed": 2,
+  "f1": 0.9991058122205663,
+  "precision": 1.0,
+  "recall": 0.9982132221560452
+ },
+ {
+  "variant": "TF-IDF + entropy + shape",
+  "model_seed": 2,
+  "rate": 0.05,
+  "noise_seed": 0,
+  "f1": 0.9302325581395349,
+  "precision": 1.0,
+  "recall": 0.8695652173913043
+ },
+ {
+  "variant": "TF-IDF + entropy + shape",
+  "model_seed": 2,
+  "rate": 0.05,
+  "noise_seed": 1,
+  "f1": 0.9319338422391857,
+  "precision": 1.0,
+  "recall": 0.8725431804645623
+ },
+ {
+  "variant": "TF-IDF + entropy + shape",
+  "model_seed": 2,
+  "rate": 0.05,
+  "noise_seed": 2,
+  "f1": 0.9312539783577339,
+  "precision": 1.0,
+  "recall": 0.8713519952352591
+ },
+ {
+  "variant": "TF-IDF + entropy + shape",
+  "model_seed": 2,
+  "rate": 0.1,
+  "noise_seed": 0,
+  "f1": 0.9249920204277051,
+  "precision": 0.9965612104539202,
+  "recall": 0.863013698630137
+ },
+ {
+  "variant": "TF-IDF + entropy + shape",
+  "model_seed": 2,
+  "rate": 0.1,
+  "noise_seed": 1,
+  "f1": 0.9194738530638434,
+  "precision": 0.9965229485396384,
+  "recall": 0.8534842167957117
+ },
+ {
+  "variant": "TF-IDF + entropy + shape",
+  "model_seed": 2,
+  "rate": 0.1,
+  "noise_seed": 2,
+  "f1": 0.923568915893828,
+  "precision": 0.9972375690607734,
+  "recall": 0.8600357355568791
+ },
+ {
+  "variant": "TF-IDF + entropy + shape",
+  "model_seed": 2,
+  "rate": 0.15,
+  "noise_seed": 0,
+  "f1": 0.9252130009466709,
+  "precision": 0.9838926174496644,
+  "recall": 0.8731387730792138
+ },
+ {
+  "variant": "TF-IDF + entropy + shape",
+  "model_seed": 2,
+  "rate": 0.15,
+  "noise_seed": 1,
+  "f1": 0.9245283018867925,
+  "precision": 0.9793471019320453,
+  "recall": 0.8755211435378202
+ },
+ {
+  "variant": "TF-IDF + entropy + shape",
+  "model_seed": 2,
+  "rate": 0.15,
+  "noise_seed": 2,
+  "f1": 0.9227860069335014,
+  "precision": 0.9799196787148594,
+  "recall": 0.8719475878499107
+ },
+ {
+  "variant": "TF-IDF + entropy + shape",
+  "model_seed": 2,
+  "rate": 0.2,
+  "noise_seed": 0,
+  "f1": 0.9195544554455446,
+  "precision": 0.9568576947842885,
+  "recall": 0.8850506253722454
+ },
+ {
+  "variant": "TF-IDF + entropy + shape",
+  "model_seed": 2,
+  "rate": 0.2,
+  "noise_seed": 1,
+  "f1": 0.9124537607891492,
+  "precision": 0.9456869009584664,
+  "recall": 0.8814770696843359
+ },
+ {
+  "variant": "TF-IDF + entropy + shape",
+  "model_seed": 2,
+  "rate": 0.2,
+  "noise_seed": 2,
+  "f1": 0.9197761194029851,
+  "precision": 0.9622641509433962,
+  "recall": 0.8808814770696843
+ }
+]

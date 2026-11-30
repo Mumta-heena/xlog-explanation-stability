@@ -1,0 +1,122 @@
+[
+ {
+  "rank": 1,
+  "feature": "tfidf::E256",
+  "mean_abs_shap": 0.056004650804513015,
+  "template": "rts: kernel terminated for reason <NUM>"
+ },
+ {
+  "rank": 2,
+  "feature": "tfidf::E3",
+  "mean_abs_shap": 0.04541761427719342,
+  "template": "generating core.<NUM>"
+ },
+ {
+  "rank": 3,
+  "feature": "tfidf::E255",
+  "mean_abs_shap": 0.04508312304312967,
+  "template": "ciod: generated <NUM> core files for program <*>"
+ },
+ {
+  "rank": 4,
+  "feature": "shape::n_unique",
+  "mean_abs_shap": 0.04501297346307348,
+  "template": "shape::n_unique"
+ },
+ {
+  "rank": 5,
+  "feature": "tfidf::E212",
+  "mean_abs_shap": 0.04263783146863226,
+  "template": "ciod: Error reading message prefix after <*> on CioStream socket to <IP>: <*> <*> <*> <*>"
+ },
+ {
+  "rank": 6,
+  "feature": "shape::repeat_ratio",
+  "mean_abs_shap": 0.04069169359184859,
+  "template": "shape::repeat_ratio"
+ },
+ {
+  "rank": 7,
+  "feature": "tfidf::E11",
+  "mean_abs_shap": 0.03747749164325004,
+  "template": "ciod: Error loading <*> invalid or missing program image, No such file or directory"
+ },
+ {
+  "rank": 8,
+  "feature": "tfidf::E152",
+  "mean_abs_shap": 0.03697211573082487,
+  "template": "<NUM> floating point alignment exceptions"
+ },
+ {
+  "rank": 9,
+  "feature": "tfidf::E119",
+  "mean_abs_shap": 0.03688567834692854,
+  "template": "data storage interrupt"
+ },
+ {
+  "rank": 10,
+  "feature": "tfidf::E20",
+  "mean_abs_shap": 0.028921520507063113,
+  "template": "instruction address: <HEX>"
+ },
+ {
+  "rank": 11,
+  "feature": "tfidf::E17",
+  "mean_abs_shap": 0.024931640509597022,
+  "template": "ciod: LOGIN <*> failed: No such file or directory"
+ },
+ {
+  "rank": 12,
+  "feature": "tfidf::E153",
+  "mean_abs_shap": 0.02403525615906428,
+  "template": "<HEX> double-hummer alignment exceptions"
+ },
+ {
+  "rank": 13,
+  "feature": "tfidf::E379",
+  "mean_abs_shap": 0.022708965282647608,
+  "template": "<NUM> microseconds spent in the rbs signal handler during <NUM> calls. <NUM> microseconds was the maximum time for a single instance of a correctable ddr."
+ },
+ {
+  "rank": 14,
+  "feature": "tfidf::E380",
+  "mean_abs_shap": 0.020550488014760775,
+  "template": "<NUM> total interrupts. <NUM> critical input interrupts. <NUM> microseconds total spent on critical input interrupts, <NUM> microseconds max time in a critical input interrupt."
+ },
+ {
+  "rank": 15,
+  "feature": "tfidf::E19",
+  "mean_abs_shap": 0.019676543638664123,
+  "template": "data TLB error interrupt"
+ },
+ {
+  "rank": 16,
+  "feature": "shape::len_log",
+  "mean_abs_shap": 0.01957124470530012,
+  "template": "shape::len_log"
+ },
+ {
+  "rank": 17,
+  "feature": "tfidf::E254",
+  "mean_abs_shap": 0.019479918903500853,
+  "template": "ciod: Error loading <*> invalid or missing program image, Permission denied"
+ },
+ {
+  "rank": 18,
+  "feature": "tfidf::E282",
+  "mean_abs_shap": 0.01729715053753493,
+  "template": "Error receiving packet on tree network, <*> <*> <NUM> <*> <*> <*> <NUM> (softheader=<HEX> <HEX> <HEX> <HEX>) PSR0=<HEX> PSR1=<HEX> PRXF=<HEX> PIXF=<HEX>"
+ },
+ {
+  "rank": 19,
+  "feature": "tfidf::E12",
+  "mean_abs_shap": 0.015575951845637214,
+  "template": "<NUM> double-hummer alignment exceptions"
+ },
+ {
+  "rank": 20,
+  "feature": "entropy::transition",
+  "mean_abs_shap": 0.012335902225143561,
+  "template": "entropy::transition"
+ }
+]

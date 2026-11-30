@@ -1,0 +1,13 @@
+{
+ "window_seconds": null,
+ "group_by_node": true,
+ "n_templates": 393,
+ "n_windows": 269155,
+ "n_train": 215324,
+ "n_test": 53831,
+ "train_anomaly_rate": 0.2630222362579183,
+ "test_anomaly_rate": 0.20380449926622207,
+ "n_features": 319,
+ "median_events_per_window": 20.0,
+ "natural_oov_rate_test": 0.11135901447242268
+}

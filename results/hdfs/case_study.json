@@ -1,0 +1,72 @@
+{
+ "flagged_index": 741,
+ "test_index": 43032,
+ "session_length": 19,
+ "jaccard5": 0.42857142857142855,
+ "label": 1,
+ "still_flagged": true,
+ "clean": [
+  {
+   "rank": 1,
+   "feature": "tfidf::E3",
+   "abs_shap": 0.09998154418848741,
+   "template": "PacketResponder <NUM> for block <BLK> <*>"
+  },
+  {
+   "rank": 2,
+   "feature": "tfidf::E4",
+   "abs_shap": 0.07310024299692844,
+   "template": "Received block <BLK> of size <NUM> from <IP>"
+  },
+  {
+   "rank": 3,
+   "feature": "tfidf::E17",
+   "abs_shap": 0.05986265639241085,
+   "template": "Deleting block <BLK> file <*>"
+  },
+  {
+   "rank": 4,
+   "feature": "tfidf::E1",
+   "abs_shap": 0.05260324847881142,
+   "template": "Receiving block <BLK> src: <IP> dest: <IP>"
+  },
+  {
+   "rank": 5,
+   "feature": "tfidf::E35",
+   "abs_shap": 0.050164552664899276,
+   "template": "<IP>:Got exception while serving <BLK> to <IP>:"
+  }
+ ],
+ "churned": [
+  {
+   "rank": 1,
+   "feature": "tfidf::E3",
+   "abs_shap": 0.07577526503364503,
+   "template": "PacketResponder <NUM> for block <BLK> <*>"
+  },
+  {
+   "rank": 2,
+   "feature": "tfidf::E1",
+   "abs_shap": 0.05383641999713278,
+   "template": "Receiving block <BLK> src: <IP> dest: <IP>"
+  },
+  {
+   "rank": 3,
+   "feature": "tfidf::E17",
+   "abs_shap": 0.05291602491349855,
+   "template": "Deleting block <BLK> file <*>"
+  },
+  {
+   "rank": 4,
+   "feature": "tfidf::E34",
+   "abs_shap": 0.050006106296291236,
+   "template": "BLOCK* NameSystem.addStoredBlock: addStoredBlock request received for <BLK> on <IP> size <NUM> But it does not belong to any file."
+  },
+  {
+   "rank": 5,
+   "feature": "tfidf::E32",
+   "abs_shap": 0.04492459875824575,
+   "template": "BLOCK* NameSystem.delete: <BLK> is added to invalidSet of <IP>"
+  }
+ ]
+}

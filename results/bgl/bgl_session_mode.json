@@ -1,0 +1,6 @@
+{
+ "session_mode": "count",
+ "window_events": 20,
+ "min_events": 2,
+ "group_by_node": true
+}
