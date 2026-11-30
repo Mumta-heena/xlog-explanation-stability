@@ -1,0 +1,5 @@
+# derived caches: regenerate with the notebooks / 01_features.py
+*.pkl
+*.npy
+__pycache__/
+.ipynb_checkpoints/
